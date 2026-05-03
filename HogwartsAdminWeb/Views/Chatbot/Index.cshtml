@@ -1,0 +1,8 @@
+<h2>Harry Potter RAG Chatbot</h2>
+<form asp-action="Ask" method="post">
+<textarea name="prompt" rows="4" placeholder="Ask anything about the wizarding world"></textarea>
+<button type="submit">Ask</button>
+</form>
+@if(ViewBag.Response != null){
+<div class="card"><h3>Your Question</h3><p>@ViewBag.Prompt</p><h3>Answer</h3><p>@ViewBag.Response</p></div>
+}
