@@ -1,7 +1,0 @@
-body { font-family: Georgia, serif; background: #0f0d1a; color: #f5e7be; margin:0; }
-header { background: #1d152b; padding: 12px; border-bottom: 2px solid #c4a962; }
-nav a, nav button { color:#f5e7be; margin-right:12px; background:none; border:none; text-decoration:none; }
-.container { max-width: 900px; margin: 20px auto; padding: 16px; background:#1a1325; border:1px solid #6d5b2d; border-radius:8px; }
-input, textarea, select, button { width:100%; padding:8px; margin:6px 0 12px; border-radius:4px; border:1px solid #6d5b2d; background:#2a1f3f; color:#f5e7be; }
-button { cursor:pointer; background:#5d3a00; }
-.card { border:1px solid #6d5b2d; padding:12px; }
